@@ -83,6 +83,7 @@ function layout({ title, description, path, body }) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
 <meta name="theme-color" content="#4F46E5">
+<meta name="ainulon-site-verification" content="43b2ea77ce37bd888adab567b95a7cdd">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
