@@ -92,3 +92,8 @@ footer a { color: var(--ink-soft); }
 .prose { max-width: 720px; padding: 40px 0 56px; line-height: 1.65; }
 .prose h1 { letter-spacing: -0.02em; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.faq { margin: 8px auto 56px; }
+.faq h2 { margin-bottom: 8px; }
+.faq h3 { font-size: 17px; margin: 22px 0 4px; }
+.faq p { margin: 0; }

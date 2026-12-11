@@ -130,6 +130,21 @@ ${sections}
 <div><h3>Free, no sign-up</h3><p>No account, no usage limits and no watermarks on your files.</p></div>
 <div><h3>Works on your phone</h3><p>Use it on your computer, tablet or phone, right in the browser.</p></div>
 </section>
+<section class="prose faq" id="faq" aria-label="Good to know">
+<h2>Good to know</h2>
+<h3>Will my Word file look exactly like the PDF?</h3>
+<p>No. PDF to Word brings over the text, headings and paragraphs so you can edit them. Images, columns and the exact layout of the PDF are not copied.</p>
+<h3>Can I edit the text in PowerPoint?</h3>
+<p>Each page goes onto a slide as an image, so the slides look just like the PDF. The text itself isn’t editable in PowerPoint.</p>
+<h3>Does PDF to Excel work with any table?</h3>
+<p>It works best with simple tables, such as bank statements and reports. Very complex tables may need some cleanup in the spreadsheet.</p>
+<h3>Why did my scanned PDF come out empty?</h3>
+<p>A scanned PDF is just pictures of pages, with no real text inside. pdfwelove doesn’t do text recognition (OCR), so use PDF to JPG or PDF to PowerPoint to keep those pages as images.</p>
+<h3>What happens when I compress a PDF?</h3>
+<p>Compression turns the pages into images to make the file much smaller. The text is no longer selectable, so keep the original.</p>
+<h3>Are my files uploaded anywhere?</h3>
+<p>No. Everything happens in your browser, on your own device. Very large files may be slow on older phones.</p>
+</section>
 </main>`,
   });
 }
