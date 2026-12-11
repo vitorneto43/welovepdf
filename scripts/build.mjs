@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { CATEGORIES, TOOLS } from "../assets/tools.js";
 
-const SITE = "https://pdfwelove.com";
+const SITE = "https://www.pdfwelove.com";
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="2" width="22" height="28" rx="5" fill="#4F46E5"/><path d="M19 2v6a3 3 0 0 0 3 3h5" fill="#A5B4FC"/><path d="M16 23.5s-6-3.6-6-7.6a3.2 3.2 0 0 1 6-1.6 3.2 3.2 0 0 1 6 1.6c0 4-6 7.6-6 7.6z" fill="#fff"/></svg>`;
